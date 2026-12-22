@@ -14,6 +14,11 @@ Please check existing issues before opening a new one. Include the app version a
 
 新規Issueを作成する前に既存の報告をご確認ください。調査に必要なアプリのバージョンや環境情報を分かる範囲で記載してください。
 
+## Privacy policy / プライバシーポリシー
+
+- [日本語版](PRIVACY.md#日本語)
+- [English version](PRIVACY.md#english)
+
 ## AI-generated content / AI生成コンテンツに関する報告
 
 A dedicated email contact for AI-generated content concerns is being prepared. Its address will be published here when it is ready.
