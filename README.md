@@ -6,8 +6,8 @@ This repository is the public support and feedback hub for Pixcuria Studio. Repo
 
 ## Website / 公式サイト
 
-- [製品紹介 / Product overview](https://64labo.github.io/PixcuriaStudio-Support/)
-- [オンラインヘルプ / Online help](https://64labo.github.io/PixcuriaStudio-Support/help.html)
+- 製品紹介 / Product overview — [日本語](https://64labo.github.io/PixcuriaStudio-Support/) | [English](https://64labo.github.io/PixcuriaStudio-Support/index-en.html)
+- オンラインヘルプ / Online help — [日本語](https://64labo.github.io/PixcuriaStudio-Support/help.html) | [English](https://64labo.github.io/PixcuriaStudio-Support/help-en.html)
 
 ## Support / サポート
 
